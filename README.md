@@ -1,5 +1,8 @@
 # mw-fMRI analysis
 
+This repository accompanies the 2026 article in *The Journal of Neuroscience*.
+[Brain Responses to Naturalistic Language during Movie-Watching as Markers of Current and Future Cognitive Function in Older Adults](https://doi.org/10.1523/JNEUROSCI.2139-25.2026)
+
 Code for nested cross-validation of demographic, structural MRI, resting-state
 fMRI, and movie-watching fMRI features. Data are not included.
 
@@ -93,4 +96,25 @@ python localization/plot_localization.py
 
 ```bash
 python -m unittest discover -s tests -v
+```
+
+## Citation
+
+If you use this code, please cite the published article.
+
+```bibtex
+@article{gong2026brain,
+  title     = {Brain Responses to Naturalistic Language during Movie-Watching as Markers of Current and Future Cognitive Function in Older Adults},
+  author    = {Gong, Xianmin and Zhang, Hongwei and Wang, Yuejiao and
+               Wong, Patrick C. M. and Fung, Helene H. and Lam, Bonnie and
+               Mok, Vincent C. T. and Kwok, Timothy C. Y. and Woo, Jean and
+               Wong, Ka Ho and Mak, Man Wai and Meng, Helen},
+  journal   = {The Journal of Neuroscience},
+  volume    = {46},
+  number    = {49},
+  pages     = {e2139252026},
+  year      = {2026},
+  publisher = {Society for Neuroscience},
+  doi       = {10.1523/JNEUROSCI.2139-25.2026}
+}
 ```
